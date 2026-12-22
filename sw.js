@@ -1,4 +1,4 @@
-const CACHE_NAME = "wrestling-v5";
+const CACHE_NAME = "wrestling-v6";
 const FILES_TO_CACHE = [
   "./version5.html",
   "./manifest.json"
