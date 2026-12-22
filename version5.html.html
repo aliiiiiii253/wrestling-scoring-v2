@@ -309,5 +309,14 @@ $('refModeBtn').onclick=()=>setDisplayMode(false);
 if(new URLSearchParams(location.search).get('display')==='1')setDisplayMode(true);
 render();renderEvents();
 </script>
+ <script>
+if ("serviceWorker" in navigator) {
+  window.addEventListener("load", () => {
+    navigator.serviceWorker.register("./sw.js")
+      .then(() => console.log("برنامه آماده اجراست"))
+      .catch(error => console.error("خطا:", error));
+  });
+}
+</script>
 </body>
 </html>
