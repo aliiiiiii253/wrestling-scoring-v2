@@ -1,7 +1,7 @@
 const CACHE_NAME = "wrestling-v6";
 const FILES_TO_CACHE = [
-  "./version5.html",
-  "./manifest.json"
+  "./version5.html.html",
+"./manifest.json"
 ];
 
 self.addEventListener("install", event => {
