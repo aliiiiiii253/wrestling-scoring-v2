@@ -1,0 +1,13 @@
+{
+  "name": "مدیریت مسابقه کشتی",
+  "short_name": "داوری کشتی",
+  "description": "برنامه مدیریت و داوری مسابقات کشتی",
+  "start_url": "./version5.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "landscape",
+  "background_color": "#ffffff",
+  "theme_color": "#16845c",
+  "lang": "fa",
+  "dir": "rtl"
+}
